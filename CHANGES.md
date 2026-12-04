@@ -9,6 +9,18 @@
 
 <!-- towncrier release notes start -->
 
+## 3.0.5 (2026-12-04)
+
+
+### Bug fixes
+
+- `api.content.move` returns the moved object if the target already has an object with the same id. @mliebischer #434
+
+
+### Internal
+
+- Update configuration files @plone 
+
 ## 3.0.4 (2026-11-03)
 
 
